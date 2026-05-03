@@ -1,0 +1,114 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://addons/VPK-Fixer/VPK_Fixer_Panel.gd" type="Script" id=1]
+
+[sub_resource type="Image" id=3]
+data = {
+"data": PoolByteArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ),
+"format": "LumAlpha8",
+"height": 16,
+"mipmaps": false,
+"width": 16
+}
+
+[sub_resource type="ImageTexture" id=2]
+flags = 4
+flags = 4
+image = SubResource( 3 )
+size = Vector2( 16, 16 )
+
+[node name="VPK Fixer" type="VBoxContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_constants/separation = 8
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_lock_": true
+}
+_path_field = NodePath("Search_HB/VPK_Path_LineEdit")
+_browes_button = NodePath("Search_HB/Browes_Output_Button")
+_delete_checkbox = NodePath("Delete_Original_CheckBox")
+_fix_button = NodePath("Actions_HB/Fix_Button")
+_copy_output_button = NodePath("Actions_HB/Copy_Output_Button")
+_log_output = NodePath("SC/Log_TextEdit")
+
+[node name="Spacer_Label" type="Label" parent="."]
+margin_right = 960.0
+margin_bottom = 24.0
+valign = 1
+
+[node name="Search_HB" type="HBoxContainer" parent="."]
+margin_top = 32.0
+margin_right = 960.0
+margin_bottom = 96.0
+custom_constants/separation = 8
+
+[node name="VPK_Path_LineEdit" type="LineEdit" parent="Search_HB"]
+margin_right = 888.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 0, 24 )
+hint_tooltip = "VPK file path to be fixed by the script later"
+size_flags_horizontal = 3
+text = "/Users/Shared/Developer_Projects/Github_Projects/Game_Engines/Godot_Vita_Builds/0_1_1/Projects/Hello 3_7_dev/Game_Builds/Hello 3_7_dev.vpk"
+placeholder_text = "VPK file path"
+
+[node name="Browes_Output_Button" type="Button" parent="Search_HB"]
+margin_left = 896.0
+margin_right = 960.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+hint_tooltip = "Open a file dialogue window to search for the games exported VPK file"
+icon = SubResource( 2 )
+icon_align = 1
+expand_icon = true
+
+[node name="Delete_Original_CheckBox" type="CheckBox" parent="."]
+margin_top = 104.0
+margin_right = 960.0
+margin_bottom = 130.0
+hint_tooltip = "If enabled will delete the original game VPK file when running the fixer script"
+pressed = true
+text = "Delete Original VPK"
+
+[node name="Actions_HB" type="HBoxContainer" parent="."]
+margin_top = 138.0
+margin_right = 960.0
+margin_bottom = 202.0
+custom_constants/separation = 8
+
+[node name="Fix_Button" type="Button" parent="Actions_HB"]
+margin_right = 64.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+hint_tooltip = "Runs a script to get all vita related app images, then scales, and converts the color data to RGB8 Indexed"
+icon = SubResource( 2 )
+icon_align = 1
+expand_icon = true
+
+[node name="Copy_Output_Button" type="Button" parent="Actions_HB"]
+margin_left = 72.0
+margin_right = 136.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+hint_tooltip = "Copy all output text to system clipboard"
+icon = SubResource( 2 )
+icon_align = 1
+expand_icon = true
+
+[node name="SC" type="ScrollContainer" parent="."]
+margin_top = 210.0
+margin_right = 960.0
+margin_bottom = 544.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Log_TextEdit" type="RichTextLabel" parent="SC"]
+margin_right = 960.0
+margin_bottom = 334.0
+focus_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+bbcode_enabled = true
+fit_content_height = true
+scroll_following = true
+selection_enabled = true
